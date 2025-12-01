@@ -6,6 +6,19 @@ A stunning, modern portfolio website featuring smooth animations, realistic effe
 
 **Development URL**: https://3000-iewcekmpelk4h6gw8xbr4-cc2fbc16.sandbox.novita.ai
 
+## 📦 GitHub Repository
+
+**Repository URL**: https://github.com/darkanglee/flexvision
+
+Clone the project:
+```bash
+git clone https://github.com/darkanglee/flexvision.git
+cd flexvision
+npm install
+npm run build
+npm run dev:sandbox
+```
+
 ## ✨ Features
 
 ### Currently Implemented
